@@ -2,7 +2,7 @@
 
 ## On the Model Capability Initiative, the Claudeonomics Contradiction, and the Information-Theoretic Impossibility of Extracting Tacit Expertise by Behavioral Observation
 
-*"https://github.com/ericrenone/The-Question-That-Determines-Everything-Meta-vs.-JPMorgan-and-the-Two-Paths-of-AI-Transformation*"
+**https://github.com/ericrenone/The-Question-That-Determines-Everything-Meta-vs.-JPMorgan-and-the-Two-Paths-of-AI-Transformation**
 
 
 ---
